@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main-page">
+      <div class="pic-container">
+        <img src="beach.jpg" />
+        <div class="trans-bg"></div>
+        <img src="logoipsum-384.png" class="logo" />
+        <p class="logo-text">Alfamin</p>
+      </div>
+      <div class="container-main">
+        <header class="text">
+          This is not a real online service! You know you need someting like
+          this in your life to help you realize your deepest dreams. Sign up now
+          to get started.
+        </header>
+        <p class="yk">You know you want to.</p>
+
+        <form>
+          <div class="form">
+            <fieldset>
+              <h2>Let's do this!</h2>
+              <div class="row">
+                <div class="field">
+                  <label for="first-name">FIRST NAME</label>
+                  <input
+                    type="text"
+                    name="first-name"
+                    id="first-name"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="last-name">LAST NAME</label>
+                  <input type="text" name="last-name" id="last-name" required />
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label for="email">EMAIL</label>
+                  <input type="email" name="mail" id="mail" />
+                </div>
+                <div class="row">
+                  <div class="field">
+                    <label for="num">PHONE NUMBER</label>
+                    <input type="number" name="tel" id="tel" />
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label for="pass">PASSWORD</label>
+                  <input
+                    type="password"
+                    name="pass"
+                    id="pass"
+                    required
+                    pattern="^(?=.*[a-z])(?=.*[A-Z]).{8,20}$"
+                  />
+                </div>
+                <div class="field">
+                  <label for="pass">CONFIRM PASSWORD</label>
+                  <input
+                    type="password"
+                    name="pass"
+                    id="pass"
+                    required
+                    pattern="^(?=.*[a-z])(?=.*[A-Z]).{8,20}$"
+                  />
+                </div>
+              </div>
+            </fieldset>
+          </div>
+        </form>
+        <div class="acc">
+          <button class="acc-btn">Create Account</button>
+        </div>
+        <p class="has-acc">Already have an account? <a href="">log in</a></p>
+      </div>
+    </div>
+  </body>
+</html>
